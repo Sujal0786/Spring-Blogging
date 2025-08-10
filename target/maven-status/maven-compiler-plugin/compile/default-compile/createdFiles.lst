@@ -1,0 +1,15 @@
+com\blogapp\entity\BlogPost.class
+com\blogapp\entity\User.class
+com\blogapp\entity\Comment.class
+com\blogapp\entity\User$Role.class
+com\blogapp\BlogApplication.class
+com\blogapp\repository\BlogPostRepository.class
+com\blogapp\repository\UserRepository.class
+com\blogapp\service\CommentService.class
+com\blogapp\controller\AuthController.class
+com\blogapp\repository\CommentRepository.class
+com\blogapp\controller\BlogController.class
+com\blogapp\controller\HomeController.class
+com\blogapp\service\UserService.class
+com\blogapp\config\SecurityConfig.class
+com\blogapp\service\BlogService.class
